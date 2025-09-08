@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <title>DonutFlip - Link Account</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+    
+    <div class="container">
+        <img src="images/logo.png" alt="DonutFlip Logo" class="logo">
+
+        <h2 class="rainbow-text">Link Your Minecraft Account</h2>
+        
+        <!-- Step 1: Enter Username -->
+        <div id="usernameSection">
+            <p class="rainbow-text">What version are you on?</p>
+            <div class="version-btn-row">
+                <button id="javaBtn" class="version-btn" onclick="chooseVersion('java')">
+                    <img src="images/javaedition.png" alt="Java Edition">
+                </button>
+                <button id="bedrockBtn" class="version-btn" onclick="chooseVersion('bedrock')">
+                    <img src="images/bedrockedition.png" alt="Bedrock Edition">
+                </button>
+            </div>
+            
+            <div id="usernameInputSection" class="hidden">
+                <p class="rainbow-text">Enter your username: (Case Sensitive)</p>
+                <div class="input-container">
+                    <span id="dotPrefix" class="dot-label rainbow-text hidden">.</span>
+                    <input type="text" id="usernameInput" placeholder="Your Minecraft username" />
+                </div>
+                <button id="startLinkingBtn" class="rainbow-text submit-btn">Start Verification</button>
+            </div>
+        </div>
+
+        <!-- Step 2: Use TPA Command -->
+        <div id="tpaSection" class="hidden">
+            <p class="rainbow-text">To verify, send a teleport request to this verification bot:</p>
+            <code id="tpaCommand" class="rainbow-text">/tpa DonutVerifyXX</code>
+            <button id="copyTpaButton" class="rainbow-text copy-btn">Copy</button>
+            <p class="rainbow-text info-text">This verification is valid for 10 minutes.</p>
+            <div class="status-container">
+                <div class="spinner"></div>
+                <p id="linkStatus" class="rainbow-text">Waiting for verification...</p>
+            </div>
+        </div>
+
+        <!-- Step 3: Success -->
+        <div id="successSection" class="hidden">
+            <div class="success-icon">✅</div>
+            <h2 class="rainbow-text">Account Linked Successfully!</h2>
+            <p class="rainbow-text">Your Minecraft account has been linked to your DonutFlip account.</p>
+            <p class="rainbow-text">You will be redirected to the homepage in a moment...</p>
+        </div>
+    </div>
+
+    <script src="js/link.js"></script>
+</body>
+</html>

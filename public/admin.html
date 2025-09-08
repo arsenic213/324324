@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <title>DonutFlip - Admin Panel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+    <div class="admin-container">
+        <header class="admin-header">
+            <img src="images/logo.png" alt="DonutFlip Logo" class="admin-logo">
+            <h1>Admin Panel</h1>
+        </header>
+        
+        <div class="admin-content">
+            <div class="admin-key-container">
+                <label for="admin-key">Admin Key:</label>
+                <input type="password" id="admin-key" placeholder="Enter admin key">
+            </div>
+            
+            <div class="auto-refresh">
+                <input type="checkbox" id="auto-refresh" checked>
+                <label for="auto-refresh">Auto-refresh every 5 seconds</label>
+            </div>
+            
+            <div id="message-container"></div>
+            
+            <button class="refresh-btn" id="refreshBtn">Refresh Pending Links</button>
+            
+            <div id="pending-links-container">
+                <p class="no-links">Loading pending links...</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/admin.js"></script>
+</body>
+</html>
